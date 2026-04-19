@@ -1,0 +1,227 @@
+5.18 《周末百万富翁》真人秀：怎么从50块钱快速起步，做到年入上亿美元？
+本文首发于不懂经知识星球
+全文约2700字
+文末有福利
+图片
+
+
+在之前的文章中，我推荐了不懂阅读共度群的一本书，《周末百万富翁》。这两天有几个人问我要这本书，好像都是做独立开发和出海的。看来大家对先进的知识和玩法还是很敏感，也很饥渴。古德。
+
+这本书的作者叫诺亚·卡根，脸书的第30号员工，被扎克伯克裁掉之后，创办了8家年入百万以上的公司，其中一家最近的年营收超过了一亿美元，这家公司叫做appsumo。是他在2010年创办的。
+
+AppSumo 是一个专注于提供软件折扣和交易的平台，主要服务于创业者、小型企业和自由职业者。它通过与软件公司合作，以折扣价格提供各种软件产品，旨在帮助创业者以较低的价格获取高质量的软件和工具，从而推动其业务的发展。
+
+
+AppSumo 和苹果的 App Store 虽然都是软件分发平台，但它们在目标用户、产品类型、运营模式和市场定位上有着显著的区别。AppSumo 专注于为创业者和小型企业提供折扣软件和商业工具，而 App Store 则是一个面向所有苹果设备用户的综合应用商店，提供各种类型的应用程序。
+
+以下是之前的两篇相关文章：
+
+高手是这样做发售的：登顶亚马逊第一名的图书发布策略
+
+不懂阅读第二期共读书目：《钱是什么》与《周末百万富翁》
+
+
+
+appsumo的发展经过，全面体现了作者在《周末百万富翁》里总结的创业方法论。这个公司就是花了50美元验证的一个点子，快速起步的。
+
+今天通过这篇复盘文章，再回顾一下那本书吧。我个人认为，不管是做自媒体，做ip，还是做产品开发，网络经济的底层逻辑是一致的。
+
+如果简单来说，就是快速启动，大量测试，找到有效的东西，在上面加倍投入，然后不断迭代，形成自己的生态系统。
+
+在这篇文章里，你还可以看到，作者在还什么还没有的时候，没有产品、没有客户、没有资本的情况下，是如何空手套白狼，开始赚第一桶金的。
+
+
+
+原文标题：AppSumo: 0 to $100M+ helping entrepreneurs launch profitable businesses
+AppSumo：帮助企业家开展盈利业务，从0的年收入过亿的发展历程
+
+
+Before founding and growing AppSumo into a $100M+ revenue business, Noah Kagan was employee #30 at Facebook, was fired 9 months later, missing out on $1.2B of stock options (0.1% at today’s valuation), grew Mint to 1M users then left, and was sued by Facebook for making games on the platform.
+
+在创立 AppSumo 并将其发展成为收入超过 1 亿美元的业务之前，Noah Kagan 是 Facebook 的第 30 号员工，9 个月后被解雇，错过了 1.2B 美元的股票期权（0.1%股份按今天的估值），将 Mint 发展到 100 万用户，然后离开，并因在该平台上制作游戏而被 Facebook 起诉。
+
+This sounds like a movie. But I promise you it’s real。
+
+这听起来像一部电影。但我向你保证这是真的。
+
+图片
+
+ 
+
+Noah was a big believer that the tools you need to grow your business shouldn’t be the things that put you out of business in the first place.
+
+诺亚坚信，发展业务所需的工具首先不应该让您破产。
+
+And so he launched AppSumo, which promoted weekly deals on awesome products that help you grow your business.
+
+因此，他推出了 AppSumo，每周都会推出优质产品的优惠活动，帮助您发展业务。
+
+Fast forward 14 years and AppSumo has launched over 1,000 products and helped 1.5M+ entrepreneurs save over $550M since 2010.
+
+一晃 14 年过去了，自 2010 年以来，AppSumo 已推出 1,000 多种产品，并帮助超过 150 万企业家节省了超过 5.5 亿美元。
+
+This is the story of how AppSumo went from Zero to One.
+
+这是 AppSumo 如何从零到一的故事。
+
+
+
+Business model: How AppSumo makes money
+一、商业模式：AppSumo 如何赚钱
+
+
+AppSumo makes money in three ways:AppSumo 通过三种方式赚钱：
+
+1. Marketplace  软件交易市场
+
+A majority of AppSumo’s revenue comes from its two-sided marketplace where it promotes the hottest lifetime software deals on upcoming products.
+
+AppSumo 的大部分收入来自其双边市场，该市场在即将推出的产品上推广最热门的终身软件优惠。
+
+图片
+
+1.5M+ entrepreneurs have saved $550M+ with AppSumo’s discounted lifetime software deals. Including saving on products like Zapier in its early days.
+
+超过 150 万企业家通过 AppSumo 的终生软件折扣优惠节省了 5.5 亿美元以上。包括早期购买 Zapier 等产品的优惠。
+
+AppSumo has become the best way to promote new software.
+
+AppSumo已经成为推广新软件的最佳方式。
+
+It essentially guarantees exposure to their audience of 1-3M monthly visitors. Giving you a massive pool of potential customers - and all you pay is a percentage of your earnings - so no upfront marketing costs.
+
+它基本上保证了每月 1-300 万访客的曝光。为您提供大量潜在客户 - 您只需支付收入的一定比例 - 因此无需预付营销费用。
+
+AppSumo even has a group of what they call “Betalings” who review products and help founders improve them before they launch.
+
+AppSumo 甚至有一群他们所谓的“Betalings”，他们在产品发布前审查产品并帮助创始人改进产品。
+
+To make it even easier for founders, AppSumo also does the marketing for you. With a dedicated video and content team for products.
+
+为了让创始人更轻松，AppSumo 还为您进行营销。拥有专门的产品视频和内容团队。
+
+ 图片
+
+AppSumo sets you and your product up for success - they win when you win.
+
+AppSumo 帮助您和您的产品走向成功 - 当您获胜时，他们也获胜。
+
+Beyond being awesome for founders, it’s also an awesome business for AppSumo. They get money upfront with very little variable costs.
+
+除了对创始人来说很棒之外，这对 AppSumo 来说也是一项很棒的业务。他们以很少的可变成本预先获得资金。
+
+
+
+2. AppSumo Plus   AppSumo会员
+
+The second way they make money is through AppSumo Plus.
+
+他们赚钱的第二种方式是通过 AppSumo Plus。
+
+A yearly subscription of $99. What do you get?
+
+每年订阅费为 99 美元。你得到了什么？
+
+More deals  更多优惠
+
+Free software  免费软件
+
+Extra savings  额外节省
+
+Some would say the Amazon Prime for Founders.
+
+有人会说像是亚马逊创始人的会员。
+
+图片
+
+On average, AppSumo Plus members save $350 per year on products.
+
+平均而言，AppSumo Plus 会员每年在产品上节省 350 美元。
+
+Much more than the $99 yearly cost.
+
+比每年 99 美元的费用高得多。
+
+
+
+3. AppSumo Originals - its own products 自家产品
+
+The last way AppSumo makes money is through its own products.
+
+AppSumo 赚钱的最后一种方式是通过自己的产品。
+
+They have created a suite of products that replace well-known SaaS tools, such as Calendly, for a one-time fee:
+
+他们创建了一套产品来替代著名的 SaaS 工具，例如 Calendly，但需一次性付费：
+
+图片
+
+ 
+
+二、AppSumo’s Growth AppSumo 的成长历程
+AppSumo has had a very interesting growth journey.
+
+AppSumo经历了一段非常有趣的成长历程。
+
+In year 1 (2010) AppSumo made $100k in revenue - a good start.
+
+第一年（2010 年）AppSumo 的收入达到 10 万美元——一个良好的开端。
+
+But then skyrocketed to $3M in revenue in 2011. Growth could only go up, right?
+
+但随后在 2011 年收入飙升至 300 万美元。增长只会继续上升，对吧？
+
+Wrong. 错。
+
+
+
+For the next two years, they stayed at $3M. Before dropping down to $2.9M in 2014.
+
+接下来的两年里，他们的价格一直保持在 300 万美元。2014 年跌至 290 万美元。
+
+During this stagnation, Noah almost sold the business for ~$2M.
+
+在这段停滞时期，诺亚差点以 200 万美元的价格出售了该业务。
+
+Luckily for Noah, this is when he found Ayman Al-Abdullah - the company’s most important hire and future CEO.
+
+对诺亚来说幸运的是，此时他找到了公司最重要的雇员和未来的首席执行官艾曼·阿卜杜拉 (Ayman Al-Abdullah)。
+
+图片
+
+ 
+
+Ayman immediately had an impact, with revenue reaching $5.5M in 2015.
+
+艾曼立即产生了影响，2015 年公司收入达到 550 万美元。
+
+In the next 6 years, he became CEO and took the company to $80M in revenue by the time he left in 2021.
+
+在接下来的 6 年里，他成为首席执行官，并在 2021 年离开时使公司收入达到 8000 万美元。
+
+ 图片
+
+After his departure as CEO, Noah stepped into the CEO role again and has developed the company into a $100M+ business.
+
+艾曼卸任首席执行官后，诺亚再次担任首席执行官，并将公司发展成为价值超过 1 亿美元的企业。
+
+
+
+Key Success Factors (KSFs) 关键成功因素 
+
+
+There have been plenty of reasons why AppSumo has seen so much success, but here are three that really stood out to me:
+
+AppSumo 取得如此巨大成功的原因有很多，但对我来说真正突出的是以下三个原因：
+
+1. Quick to validate: Noah understands that the most important part of starting a business is validating if people will pay for the product or service. He ran a test deal on Reddit and set a target number of sales that would determine if AppSumo was a real business or just a cool idea.
+
+1. 快速验证：诺亚明白，创业最重要的部分是验证人们是否愿意为产品或服务付费。他在 Reddit 上进行了一项测试交易，并设定了目标销售数量，以确定 AppSumo 是一项真正的业务还是只是一个很酷的想法。
+
+2. Double down on what works: AppSumo is a strong believer in testing new ideas and doubling down on what works. For them, this was email marketing, which they are absolutely crushing with ~50% of revenue coming from it, another test and double-down lever was a creative giveaway program that drove 250k newsletter subscribers.
+
+2. 加倍做有效的事：AppSumo 坚信测试新想法并加倍努力。对他们来说，这就是电子邮件营销，他们绝对会碾压电子邮件营销，约 50% 的收入来自于此，另一个测试和双倍杠杆是创意赠品计划，该计划吸引了 25 万时事通讯订阅者。
+
+……………………
+
+【全文内容约7000字，剩余内容欢迎移步不懂经知识星球阅读。星球专注分享超级个企、个人IP、一个创投家的先进经验和知识。现在订阅星球还可免费加入共读社群，星球现价499元/年，即将调价为699。预定从速，下图底部扫码。】

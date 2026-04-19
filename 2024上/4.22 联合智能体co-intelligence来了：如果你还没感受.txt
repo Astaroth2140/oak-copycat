@@ -1,0 +1,147 @@
+4.22 联合智能体co-intelligence来了：如果你还没感受到存在的危机，你就没有真正用过AI
+本文首发于不懂经知识星球
+全文约5000字
+文末有惊喜
+
+
+
+“在这个挤满知识的世界，你手持着对人工智能的理解之火炬，站在创新的边缘。然而，当世界期待你将其照亮时，这火炬却未能点燃。这并非因为世界尚未准备好，而是因为你让商业的低语熄灭了它的火焰。这不是世界的损失，而是你的损失。”
+
+
+
+一、
+
+这么激荡人心，让人浑身过电的话，是谁说的？
+
+是AI。
+
+是今天要推荐的这本书的作者，和ai的对话。他想写一本关于ai的书，但又觉得太费事想打退堂鼓，就让ai刺激一下他。
+
+看到这段话，作者一下子就感觉鸡血充满，于是就有了这本书。
+
+ai是不是很可怕，它已经破解了人类的语言和心理，可以把人当成奴隶一样驱使，哈哈哈。
+
+图片
+
+这本书就是《co-intelligence: working and living with ai》，刚刚出炉，本号全网首发。我把它翻译为《联合智能体：与ai一起工作和生活》。
+
+这本书的作者是ethan mollick伊森·莫里克，他是沃顿商学院的教授，人工智能专家。在不懂经知识星球，我分享过他几篇关于ai的文章。这本书讲的主要就是他如何在工作和生活中使用ai，以及对ai发展和对创作者经济的影响做的展望。
+
+
+
+二、
+
+昨天，华尔街日报发了一篇文章，《商学院正在全力拥抱ai》。文章开篇就介绍了莫里克的工作和实验。
+
+今年春季，沃顿商学院(Wharton School)的教授伊森·莫里克(Ethan Mollick)给学生布置了一项任务，要求他们把一部分工作交给人工智能(AI)自动完成。
+
+
+
+莫里克告诉这些宾夕法尼亚大学的学生，他们一旦了解AI能够做什么，应该会对自己的能力感到不安。
+
+
+
+“如果你没有感到生存危机，你就没有真正使用过AI，”他说，“你需要经历三个不眠之夜。”
+
+
+
+在之前的文章中，莫里克谈到，根据一篇最新的论文，ai大模型的进化速度，不遵循摩尔定律，而是摩尔定律的几倍。
+
+摩尔定律认为计算机芯片上的晶体管数量大约每两年翻一番。论文中的主要衡量标准是模型的表现如何，作者发现，实现特定水平的AI能力所需的计算力每5到14个月减半，而不是摩尔定律的24个月。
+
+图片
+较低的困惑度水平更好，这是一个对数坐标，它显示了随时间的指数级改善。
+
+
+
+论文还表明，改善速度并没有随时间减慢，至少到目前为止还没有。
+
+当然，这并不意味着AI的能力提升将继续无限期地进行，或者他们在写作方面的改善速度将与其他任务一样快。
+
+我们可能会看到，AI的能力进入平稳期，增长放缓，或者持续指数级收益。只不过，我们并不知道接下来会发生什么。
+
+“我只知道，基于未来一年在前面等着我们的变化，以后所有的书可能都和我这一本非常不同（莫里克暗示未来的书可能主要由AI写作）。”
+
+
+
+三、
+
+针对这种挑战，莫里克建议我们，最有价值的方式是成为一个cyberg半人马或者半人半机器。也就是整合人和机器的工作方式，形成联合智能体co-intelligence。
+
+半人马工作在人和机器之间有明确的界限，就像神话中半人马的人体和马身之间的界限一样。它依赖于战略性的劳动分工，根据每个实体的优势和能力，在人工智能和人类智能之间切换，分配责任。
+
+“当我在人工智能的帮助下进行分析时，我会决定做什么统计方法，然后让人工智能处理生成图表。在我们BCG的研究中，半人马会做他们最”擅长的工作，然后将任务移交给人工智能。”
+
+
+
+另一方面，半人半机器将机器和人混合在一起，深度整合两者。半人半机器不仅仅是委派任务；它们与人工智能的努力交织在一起，在崎岖的边界上来回移动。
+
+“任务的一部分被交给AI，比如开始一个句子，后面让AI来完成，这样半人半机器就发现自己与AI并肩工作。没有半人半机器和半人马，我的书就无法以今天你可以订购的形式写出来。”
+
+更多内容，欢迎订阅不懂经知识星球了解，获取该书内部中英文版本及更多高杠杆资源。或加入不懂阅读社群。现在订阅星球还可免费加入社群。文末图片扫码。
+
+图片
+
+
+
+下面附送华尔街日报文章：《商学院正在全力拥抱ai》。
+
+At the Wharton School this spring, Prof. Ethan Mollick assigned students the task of automating away part of their jobs.
+今年春季，沃顿商学院(Wharton School)的教授伊桑·莫利克(Ethan Mollick)给学生布置了一项任务，要求他们把一部分工作交给人工智能(AI)自动完成。
+Mollick tells his students at the University of Pennsylvania to expect to feel insecure about their own capabilities once they understand what artificial intelligence can do.
+莫利克告诉这些宾夕法尼亚大学(University of Pennsylvania)的学生，他们一旦了解AI能够做什么，应该会对自己的能力感到不安。
+“You haven’t used AI until you’ve had an existential crisis,” he said. “You need three sleepless nights.”
+“如果你没有生发出存在危机，你就没有真正使用过AI，”他说。“你需要经历三个不眠之夜。”
+
+Top business schools are pushing M.B.A. candidates and undergraduates to use artificial intelligence as a second brain. Students are eager for the instruction as employers increasingly hire talent with AI skills.
+顶尖商学院正在鼓励工商管理硕士(MBA)项目候选人和本科生将人工智能作为第二个大脑来使用。学生们也渴望获得相关指导，因为雇主越来越青睐具备AI技能的人才。
+American University’s Kogod School of Business is putting an unusually high emphasis on AI, threading teaching on the technology through 20 new or adapted classes, from forensic accounting to marketing, which will roll out next school year. Professors this week started training on how to use and teach AI tools.
+美利坚大学科戈德商学院(Kogod School of Business)格外重视AI，将AI教学贯穿于20门新课程或经调整的课程之中，这些课程将在下一学年开设，从法务会计到市场营销无所不包。该校教授从本周（译者注：4月3日当周）开始接受培训，学习如何使用和教授AI工具。
+Understanding and using AI is now a foundational concept, much like learning to write or reason, said David Marchick, dean of Kogod.
+科戈德商学院院长戴维·马奇克(David Marchick)说，如今，理解和使用AI是一个基本概念，就像学习写作或推理一样。
+“Every young person needs to know how to use AI in whatever they do,” he said of the decision to embed AI instruction into every part of the business school’s undergraduate core curriculum.
+“每个年轻人，不管他们做什么，都需要了解如何使用AI，”他在谈及将AI教学嵌入商学院本科核心课程中每一部分的决定时表示。
+
+Marchick, who uses ChatGPT to prep presentations to alumni and professors, ordered a review of Kogod’s coursework in December after Brett Wilson, a venture capitalist with Swift Ventures, visited campus and told students that they wouldn’t lose jobs to AI, but rather to professionals who are more skilled in deploying it.
+马奇克使用ChatGPT来准备面向校友和教授的演示文稿。去年12月，他在Swift Ventures的风险投资人布雷特·威尔逊(Brett Wilson)访问该校之后提出了重新评估科戈德课程安排的要求。威尔逊当时告诉学生，他们不会因为AI本身而失业，但会因为败给更善于运用AI的专业人士而失业。
+American’s new AI classwork will include text mining, predictive analytics and using ChatGPT to prepare for negotiations, whether navigating workplace conflict or advocating for a promotion. New courses include one on AI in human-resource management and a new business and entertainment class focused on AI, a core issue of last year’s Hollywood writers strike.
+美利坚大学新的AI课堂活动将包括文本挖掘、预测分析和利用ChatGPT准备各种谈判，比如通过谈判化解职场冲突或争取晋升。新课程中有一门涉及AI在人力资源管理中的应用，还有一门新的商业与娱乐课程以AI为侧重点（AI是去年好莱坞编剧罢工事件牵涉的核心问题）。
+Officials and faculty at Columbia Business School and Duke University’s Fuqua School of Business say fluency in AI will be key to graduates’ success in the corporate world, allowing them to climb the ranks of management. Forty percent of prospective business-school students surveyed by the Graduate Management Admission Council said learning AI is essential to a graduate business degree—a jump from 29% in 2022.
+哥伦比亚大学商学院(Columbia Business School)和杜克大学(Duke University)富卡商学院(Fuqua School of Business)的管理人员和教师表示，熟练掌握AI将是毕业生在企业界取得成功的关键，能够帮助他们在管理层级中向上攀升。在接受管理专业研究生入学委员会(Graduate Management Admission Council)调查的打算入读商学院的学生中，有40%的人表示，学习AI对于修读工商管理硕士学位至关重要——这一比例远高于2022年的29%。
+Many of them are also anxious that their jobs could be replaced by generative AI. Much of entry-level work could be automated, the management-consulting group Oliver Wyman projected in a recent report. That means that future early-career jobs might require a more muscular skillset and more closely resemble first-level management roles.
+他们中的许多人还担心自己的工作会被生成式AI取代。管理咨询集团奥纬咨询(Oliver Wyman)在最近的一份报告中预测，许多入门级工作都可能实现自动化。这意味着，未来职业生涯早期的工作可能需要更强大的技能组合，而且更接近初级管理职位。
+
+Faster thinking提升思考速度
+Business-school professors are now encouraging students to use generative AI as a tool, akin to a calculator for doing math.
+商学院的教授现在鼓励学生将生成式AI作为工具来使用，就像使用计算器解数学题一样。
+M.B.A.s should be using AI to generate ideas quickly and comprehensively, according to Sheena Iyengar, a Columbia Business School professor who wrote “Think Bigger,” a book on innovation. But it’s still up to people to make good decisions and ask the technology the right questions.
+哥伦比亚大学商学院教授、关于创新的《大格局思考》（Think Bigger）一书作者希娜·艾扬格(Sheena Iyengar)说，MBA学生应该利用AI来快速、全面地生成创意。但仍然要由人来作出好的决定，并向技术工具提出正确的问题。
+“You still have to direct it, otherwise it will give you crap,” she said. “You cannot eliminate human judgment.”
+“还是得引导它，否则它会给你一堆没用的东西，”她说。“不能没有人的判断。”
+One exercise that Iyengar walks her students through is using AI to generate business idea pitches from the automated perspectives of Tom Brady, Martha Stewart and Barack Obama. The assignment illustrates how ideas can be reframed for different audiences and based on different points of view.
+艾扬格会指导学生做一项练习，让他们模拟汤姆·布雷迪(Tom Brady)、玛莎·斯图尔特(Martha Stewart)和巴拉克·奥巴马(Barack Obama)的视角，使用AI来生成商业创意提案。这项作业能够让学生了解如何针对不同受众、基于不同观点重构创意。
+Blake Bergeron, a 27-year-old M.B.A. student at Columbia, used generative AI to brainstorm new business ideas for a project last fall. One it returned was a travel service that recommends destinations based on a person’s social networks, pulling data from their friends’ posts. Bergeron’s team asked the AI to pressure-test the idea, coming up with pros and cons, and for potential business models.
+27岁的布莱克·伯杰龙(Blake Bergeron)是哥伦比亚大学的MBA学生，去年秋季，他利用生成式AI为一个项目“头脑风暴”新颖的商业创意。AI给出了一个创意，这是一项基于个人社交网络推荐目的地的旅游服务，该服务从好友的贴文中提取数据。伯杰龙的小组让AI对该创意进行压力测试，找出利弊和潜在的商业模式。
+西北大学凯洛格管理学院教授罗伯特·布雷鼓励学生把AI当作“一个特别熟练的实习生”。
+Bergeron said he noticed pitfalls as he experimented. When his team asked the generative AI tool for ways to market the travel service, it spit out a group of very similar ideas. From there, Bergeron said, the students had to coax the tool to get creative, asking for one out-of-the-box idea at a time.
+伯杰龙说，他在实验过程中发现了一些缺陷。当他的小组询问生成式AI工具如何营销这项旅游服务时，该工具吐出了一组非常雷同的构想。伯杰龙说，从这里开始，学生就必须引导该工具发挥创造力，通过提问，每次获取一个突破常规的构想。
+Professors say that through this instruction, they hope students learn where AI is currently weak. Mathematics and citations are two areas where mistakes abound. At Kogod this week, executives who were training professors in AI stressed that adopters of the technology needed to do a human review and edit all AI-generated content, including analysis, before sharing the materials.
+教授们说，他们希望通过这种教学，让学生了解AI目前存在的薄弱之处。数学计算和引用是错误频发的两个领域。本周，对科戈德的教授进行AI培训的业界高管强调，采用AI技术的人在分享材料之前，需要对AI生成的所有内容，包括分析，进行人工审核和编辑。
+
+Faster doing提升行动速度
+When Robert Bray, who teaches operations management at Northwestern’s Kellogg School of Management, realized that ChatGPT could answer nearly every question in the textbook he uses for his data analytics course, he updated the syllabus. Last year, he started to focus on teaching coding using large-language models, which are trained on vast amounts of data to generate text and code. Enrollment jumped to 55 from 21 M.B.A. students, he said.
+在西北大学凯洛格管理学院(Kellogg School of Management)教授运营管理的罗伯特·布雷(Robert Bray)突然意识到，ChatGPT几乎可以回答他的数据分析课程教材中的所有问题，于是他更新了教学大纲。去年，他开始把如何用大型语言模型（这些模型利用大量数据进行训练，以生成文本和代码）来编程作为授课重点。选这门课的MBA学生一下子从21名跃升至55名，他说。
+Before, engineers had an edge against business graduates because of their technical expertise, but now M.B.A.s can use AI to compete in that zone, Bray said.
+布雷说，以前，工程专业毕业生比商科毕业生更有优势，因为他们拥有技术专长，但现在MBA毕业生可以利用AI在这一领域展开竞争。
+He encourages his students to offload as much work as possible to AI, treating it like “a really proficient intern.”
+他鼓励学生把尽可能多的工作“卸载”给AI，把AI当作“一个特别熟练的实习生”。
+Ben Morton, one of Bray’s students, is bullish on AI but knows he needs to be able to work without it. He did some coding with ChatGPT for class and wondered: If ChatGPT were down for a week, could he still get work done?
+本·莫顿(Ben Morton)是布雷的一名学生，他看好AI，但也知道自己要有能力在不依赖AI的情况下工作。他在课内用ChatGPT做了一些编程工作，但他自问：如果ChatGPT有一周不能使用，我还能完成工作吗？
+Learning to code with the help of generative AI sped up his development.
+他借助生成式AI来学习编程，这加快了他水平提升的速度。
+“I know so much more about programming than I did six months ago,” said Morton, 27. “Everyone’s capabilities are exponentially increasing.”
+“我对编程的了解比六个月前多多了，”27岁的莫顿说。“每个人的能力都在突飞猛进。”
+Several professors said they can teach more material with AI’s assistance. One said that because AI could solve his lab assignments, he no longer needed much of the class time for those activities. With the extra hours he has students present to their peers on AI innovations. Campus is where students should think through how to use AI responsibly, said Bill Boulding, dean of Duke’s Fuqua School.
+几位教授说，有了AI的辅助，他们可以教更多的东西。一位教授说，由于AI可以解决他的实验作业，他不需要再花费大量的课堂时间来进行这些活动。有了额外的课时，他就让学生向同学们介绍AI创新。杜克大学富卡商学院院长比尔·博尔丁(Bill Boulding)说，学生应该在校园里思考如何负责任地使用AI。
+“How do we embrace it? That is the right way to approach this—we can’t stop this,” he said. “It has eaten our world. It will eat everyone else’s world.”
+“我们如何拥抱它？这才是对待AI的正确方式——我们无法阻止它，”他说。“它已经吞噬了我们的世界。它还将吞噬其他所有人的世界。”【完】
